@@ -107,7 +107,7 @@ npm run dev
 -   **"Token has expired"**: Log out and log back in to refresh your JWT token.
 
 ---
-*Built with ❤️ by BrainBlast Team*
+*Built by  Raj Kalash Tiwari*
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/04cf07b5-d490-4760-8637-34e651a79628" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/a53d3dff-2180-4d18-981a-69d5c8ac247b" />
 <img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/f5f944df-46a3-40a8-a5ff-fd5956ed9cd1" />
