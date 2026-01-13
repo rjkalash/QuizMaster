@@ -43,6 +43,7 @@ class Submission(db.Model):
     quiz_id = db.Column(db.Integer, db.ForeignKey('quiz.id'), nullable=False)
     score = db.Column(db.Integer, nullable=False)
     completion_time = db.Column(db.DateTime, default=datetime.utcnow)
+    version = db.Column(db.Integer, default=1, nullable=False) # Optimistic Locking
     answers = db.relationship('Answer', backref='submission', lazy=True, cascade="all, delete-orphan")
 
 class Answer(db.Model):
